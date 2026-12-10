@@ -1,0 +1,10 @@
+{
+  "idx": 0,
+  "arm": "C-Tied",
+  "repo_id": "Dhrubog/approval-gate-classifier",
+  "configuration_sha256": "48e3dbedeab52e9ad0ad45c6d2a67255b0be39b77e69ed715253f06d976bb26b",
+  "output_sha256": "13ee1e9e2678215d1da2de9b80202252fa5039045ab2431ce99313b2d61fe835",
+  "windows": 56,
+  "tokens": 113685,
+  "structure_sha256": "441e7e1c25686ba17e12cd177bbef3f72fb5491bfc4561539df0b5643960cde5"
+}

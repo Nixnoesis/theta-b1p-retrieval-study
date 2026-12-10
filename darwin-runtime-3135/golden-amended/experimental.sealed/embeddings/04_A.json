@@ -1,0 +1,10 @@
+{
+  "idx": 4,
+  "arm": "A",
+  "repo_id": "tchamna/whisper-tiny-nufi-checkpoint-10956",
+  "configuration_sha256": "48e3dbedeab52e9ad0ad45c6d2a67255b0be39b77e69ed715253f06d976bb26b",
+  "output_sha256": "7bc465120b1a09682d2392c425c5da13f114c4a6d929df7e5b685c9fc26d35b8",
+  "windows": 144,
+  "tokens": 293760,
+  "structure_sha256": "21d11b5f428fb3264715a696df265e44a27b60dbe1e50f5a2df928fce5a2c49e"
+}

@@ -1,0 +1,12 @@
+{
+  "torch": {
+    "url": "https://files.pythonhosted.org/packages/87/fa/efeb85d3ba1d8ef497664db5358ac72a7d1d0f1d8a8ad487cba89753f279/torch-2.15.0-cp313-cp313-macosx_14_0_arm64.whl",
+    "filename": "torch-2.15.0-cp313-cp313-macosx_14_0_arm64.whl",
+    "sha256": "fbefd73b521d3c75c5a1d7c77056b2c6339b81468d14d4e33c55f525418a5855"
+  },
+  "wsl-theta": {
+    "url": "https://files.pythonhosted.org/packages/ee/18/f3bbb7696c921fbc6c3af7f4851008714a9e5454bb1647ae32e2a6fe8fe4/wsl_theta-1.0.2-py3-none-any.whl",
+    "filename": "wsl_theta-1.0.2-py3-none-any.whl",
+    "sha256": "a4f9f45dc0e22e1cc9798ece21f2393140485a970bc61401404318cc21c03bc7"
+  }
+}

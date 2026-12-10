@@ -1,0 +1,9 @@
+{
+  "power_source": "Now drawing from 'Battery Power'",
+  "external_power_evidence": [
+    "\"ExternalConnected\" = No",
+    "\"ExternalChargeCapable\" = No",
+    "\"IsCharging\" = No"
+  ],
+  "verdict": "HOLD before experimental execution"
+}

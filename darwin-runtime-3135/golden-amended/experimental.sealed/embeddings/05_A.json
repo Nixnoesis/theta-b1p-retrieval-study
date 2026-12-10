@@ -1,0 +1,10 @@
+{
+  "idx": 5,
+  "arm": "A",
+  "repo_id": "turaco-research/turaco-asr-wes-base",
+  "configuration_sha256": "48e3dbedeab52e9ad0ad45c6d2a67255b0be39b77e69ed715253f06d976bb26b",
+  "output_sha256": "d468be9c54b261cfe4836aee3fb9ef987dd6ad145aa3c87f4b845bc7abc00e79",
+  "windows": 190,
+  "tokens": 387332,
+  "structure_sha256": "8680e34473c999a2ee22ae73eed1f8b33976a7160b7220520d638741ffa67a96"
+}

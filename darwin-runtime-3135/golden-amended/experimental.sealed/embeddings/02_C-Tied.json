@@ -1,0 +1,10 @@
+{
+  "idx": 2,
+  "arm": "C-Tied",
+  "repo_id": "smrzn/gesture-music-vit-base",
+  "configuration_sha256": "48e3dbedeab52e9ad0ad45c6d2a67255b0be39b77e69ed715253f06d976bb26b",
+  "output_sha256": "c6118c3e2b97e7558bccedf9bbb9afe2171f7337ab4834b6971ee610a773582c",
+  "windows": 164,
+  "tokens": 335206,
+  "structure_sha256": "0dbef46a2022e07dd1ad71c09c90c190ad25c14f7b8016a363b1ba9858a8b94b"
+}

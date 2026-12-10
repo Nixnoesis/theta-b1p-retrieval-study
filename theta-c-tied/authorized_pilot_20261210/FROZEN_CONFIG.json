@@ -1,0 +1,277 @@
+{
+  "sha256": "48e3dbedeab52e9ad0ad45c6d2a67255b0be39b77e69ed715253f06d976bb26b",
+  "config": {
+    "schema": "theta-b1p-c-tied/1",
+    "prior_preflight_sha256": "9c1f12f1deb5cb63771294357250fec1f307701e3b8df42b9f8458d14b73b98e",
+    "cohort": [
+      {
+        "repo_id": "Dhrubog/approval-gate-classifier",
+        "revision": "8b7ccafcbac3949ed45445d4dca6357b25f9907a",
+        "model_type": "bert",
+        "arch_class": "BertForSequenceClassification",
+        "arm_order": [
+          "A",
+          "B",
+          "C-Tied"
+        ],
+        "seed_index": {
+          "A": null,
+          "B": 0,
+          "C-Tied": 0
+        },
+        "B_effective_seed": 1163069639,
+        "C_master_seed": 3225472819,
+        "C_key_rng": "stable_seed(C_master_seed,key) mod 2^31",
+        "expected_windows_per_arm": 56,
+        "checkpoint_sha256": "bd0f776458b9a1fa0fb5011f1d347cdcee4e2fc871712180869f85b1bc04039a",
+        "model_config_sha256": "0e63908ac468f78b605987832eae070c61faf9f7dc8a56cafac29bfda22e9257",
+        "float_state_schema_sha256": "1c279ca20c71204716a7c8be32f50e933cd0bdb45e3ac679f135d1f8c2cce4ee"
+      },
+      {
+        "repo_id": "zenvex-hf/semantic-chunk-boundary-bert",
+        "revision": "2cf28284e53d20a696ce4111f368d312fef5399b",
+        "model_type": "bert",
+        "arch_class": "BertForSequenceClassification",
+        "arm_order": [
+          "A",
+          "B",
+          "C-Tied"
+        ],
+        "seed_index": {
+          "A": null,
+          "B": 0,
+          "C-Tied": 0
+        },
+        "B_effective_seed": 513685140,
+        "C_master_seed": 569840516,
+        "C_key_rng": "stable_seed(C_master_seed,key) mod 2^31",
+        "expected_windows_per_arm": 81,
+        "checkpoint_sha256": "1bf1e65605e7d69db9405410e81295b57711816cbfeaf398ba6ef938f73fe1c7",
+        "model_config_sha256": "42f1b53519a66813391bd27984b921609c53379a76613abfeb47de04514a92d6",
+        "float_state_schema_sha256": "024ad39305d2c02de88ba75c9b1633e4871d33be93ab4d2a58fdec7ee331b1a6"
+      },
+      {
+        "repo_id": "smrzn/gesture-music-vit-base",
+        "revision": "239096382b83d8ca40c8a92d16a8a5e94a1632d9",
+        "model_type": "vit",
+        "arch_class": "ViTForImageClassification",
+        "arm_order": [
+          "A",
+          "B",
+          "C-Tied"
+        ],
+        "seed_index": {
+          "A": null,
+          "B": 0,
+          "C-Tied": 0
+        },
+        "B_effective_seed": 1365349225,
+        "C_master_seed": 3568112187,
+        "C_key_rng": "stable_seed(C_master_seed,key) mod 2^31",
+        "expected_windows_per_arm": 164,
+        "checkpoint_sha256": "c32b4e5924768e4588108993685cf36fcea4a7d57fdde4a085707b0184f767a3",
+        "model_config_sha256": "6c39755e2ff78c6a122a38c85baed46ffcf160acf0caba4a2f9db429e983b638",
+        "float_state_schema_sha256": "8c0b06ac919f6ea51759320f2e4b6716a306e8091303c21100dd5c945071a9eb"
+      },
+      {
+        "repo_id": "ezejiemmanuel/vit-retina-multidisease-odir5k-384",
+        "revision": "f0e2a2edeafb9da99210618e76c4950e8654fdbb",
+        "model_type": "vit",
+        "arch_class": "ViTForImageClassification",
+        "arm_order": [
+          "A",
+          "B",
+          "C-Tied"
+        ],
+        "seed_index": {
+          "A": null,
+          "B": 0,
+          "C-Tied": 0
+        },
+        "B_effective_seed": 898350292,
+        "C_master_seed": 2680938368,
+        "C_key_rng": "stable_seed(C_master_seed,key) mod 2^31",
+        "expected_windows_per_arm": 165,
+        "checkpoint_sha256": "229025a8588bcd14773b6afdc79ec2c11601e3dc69c562ca042d2564cc7518ce",
+        "model_config_sha256": "1f627344a0db3db94506f1dc7216fada92e0fab8a6ec71c7a156c72768f4f28d",
+        "float_state_schema_sha256": "bb9aae78f916463f865ce8f5315eed2310bac80659ef22631703d18f6d0de160"
+      },
+      {
+        "repo_id": "tchamna/whisper-tiny-nufi-checkpoint-10956",
+        "revision": "1399b05c8254636115f77e9d9c6e7b204c2c8bbe",
+        "model_type": "whisper",
+        "arch_class": "WhisperForConditionalGeneration",
+        "arm_order": [
+          "A",
+          "B",
+          "C-Tied"
+        ],
+        "seed_index": {
+          "A": null,
+          "B": 0,
+          "C-Tied": 0
+        },
+        "B_effective_seed": 801073890,
+        "C_master_seed": 3070750199,
+        "C_key_rng": "stable_seed(C_master_seed,key) mod 2^31",
+        "expected_windows_per_arm": 144,
+        "checkpoint_sha256": "15eb77f06d3855ef97a3ff65afd31ec21c94aaa1bd4bd633164d3c0a8b151b21",
+        "model_config_sha256": "8c94278244aa2337f1606b3a964d988f8ed42a08a0621652e91ce18db568bb60",
+        "float_state_schema_sha256": "73b815f6a45c2bc8723d3b3384076c95d178ff78144901ed6394d4198332fe52"
+      },
+      {
+        "repo_id": "turaco-research/turaco-asr-wes-base",
+        "revision": "23d444a7e1f47e3470616c59b6dbf0cb1ccc88e8",
+        "model_type": "whisper",
+        "arch_class": "WhisperForConditionalGeneration",
+        "arm_order": [
+          "A",
+          "B",
+          "C-Tied"
+        ],
+        "seed_index": {
+          "A": null,
+          "B": 0,
+          "C-Tied": 0
+        },
+        "B_effective_seed": 87299395,
+        "C_master_seed": 27667002,
+        "C_key_rng": "stable_seed(C_master_seed,key) mod 2^31",
+        "expected_windows_per_arm": 190,
+        "checkpoint_sha256": "4c2bbcac24f0e1e166e48d2bf04c5dfaf766cfeaca879c1263fc5c365220e330",
+        "model_config_sha256": "10d18f419eca34db5f82b2b767a8b72cb5e0098e29be5c6e77583ff83148284f",
+        "float_state_schema_sha256": "b5393c2845029bbef64813deb1d6d6759f79aaab5b0f5cf50155f892dda4e7cf"
+      }
+    ],
+    "expected_encodes": 18,
+    "expected_windows": 2400,
+    "arm_order": [
+      "A",
+      "B",
+      "C-Tied"
+    ],
+    "host": {
+      "cpu_name": "AMD EPYC 9V74 80-Core Processor",
+      "cpu_vendor": "AuthenticAMD",
+      "cpu_family": "25",
+      "cpu_model": "17",
+      "cpu_stepping": "1",
+      "cpu_flags_sha256": "97ad7072f3109337b5d31369c9e1e170405a0dad0bba70b3080c5733508e784b",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.13.5",
+      "torch": "2.15.0+cpu",
+      "torch_config_sha256": "0fe87689fb3058e61b13f1ae3e91525ead91ae5d1b8b133786551616ca788937"
+    },
+    "caps": {
+      "rss_bytes": 6500000000,
+      "swap_growth_bytes": 1073741824,
+      "minimum_available_fraction": 0.1,
+      "minimum_disk_free_bytes": 1073741824,
+      "wall_seconds": 9900,
+      "max_concurrent_jobs": 1
+    },
+    "execution": {
+      "cpu": true,
+      "dtype": "float32",
+      "amp": false,
+      "intraop": 4,
+      "interop": 9,
+      "omp": 4,
+      "mkl": 4,
+      "openblas": 4,
+      "seeding": {
+        "audit_seed": 20261210,
+        "intervention_index": 0
+      },
+      "deterministic": true,
+      "deterministic_warn_only": false,
+      "posterior": "mean",
+      "batch": 1,
+      "window": 2048,
+      "backend": "aten::_scaled_dot_product_flash_attention_for_cpu"
+    },
+    "reference": {
+      "pooled_bytes_sha256": "4f5b3c5bcc6f2660464d0decc6f41d2472e194ece1ef33cbce44fb7c90e109ea",
+      "windows": 17,
+      "independent_processes": 2
+    },
+    "eval": {
+      "score_dtype": "float64",
+      "alternate_dtype": "float32",
+      "tie_break": "lowest original row",
+      "gallery": "full pinned 200M; unknown never counts as hit",
+      "fixture": "six fixed cases, no inference gates"
+    },
+    "dependencies": {
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "pyarrow": "26.0.1",
+      "huggingface_hub": "2.6.0",
+      "torch": "2.15.0+cpu",
+      "transformers": "5.27.0",
+      "diffusers": "0.43.0",
+      "safetensors": "0.8.0",
+      "wsl-theta": "1.0.2"
+    },
+    "assets": {
+      "theta-candidate-b-validation/hf/hub/models--weightspacelabs--theta-200M/snapshots/1ca50ef01360affdefa2f704371f9d51ba7291d8/model/model.safetensors": "b0cf54a408762e83673edb3308c3c2f752a840911eecf8090d5d78cdd1c12bbc",
+      "theta-candidate-b-validation/inputs/200M.parquet": "24aadaaf8aa2603dd56f5b01d0825d96ac303ca1848fb2def62e52ed08f41d7e",
+      "theta-candidate-b-validation/hf/hub/models--weightspacelabs--theta-200M/snapshots/1ca50ef01360affdefa2f704371f9d51ba7291d8/preprocessing/lape_config.json": "4329e20491cbc5316718cf5aefb74ee56d650403607564e90349a0e015e15170",
+      "theta-candidate-b-validation/hf/hub/models--weightspacelabs--theta-200M/snapshots/1ca50ef01360affdefa2f704371f9d51ba7291d8/preprocessing/lape_index.json": "b654ac413a57ae8324119bc1677ed066efb83c6dc8bc9f43325d25a91784d535",
+      "theta-candidate-b-validation/hf/hub/models--weightspacelabs--theta-200M/snapshots/1ca50ef01360affdefa2f704371f9d51ba7291d8/preprocessing/lape.safetensors": "cec11468762c75ee42fb50ecc1a275e3705b546671613ec472113d44dc173178",
+      "theta-candidate-b-validation/hf/hub/models--weightspacelabs--theta-200M/snapshots/1ca50ef01360affdefa2f704371f9d51ba7291d8/config.json": "2a89eb34d448f22d9832545ac3268d98dccdc65919d43df2cb0ad271b8699b59",
+      "theta-candidate-b-validation/hf/hub/models--weightspacelabs--theta-200M/snapshots/1ca50ef01360affdefa2f704371f9d51ba7291d8/model/config.json": "3414d57c9febcd84e1485aa9ef6be6df58cd1f34dc2bc3bf9462e55c7a5ca39d",
+      "theta-candidate-b-validation/hf/hub/models--spatialgeography--bert-tiny-sst2-sentiment-demo/snapshots/17880ce23e14f356569bf67045e4def927630b89/config.json": "0e3ba74b117559d6aa4ee54e0b3546ba360117d92491bec6f741558c114f3a61",
+      "theta-candidate-b-validation/hf/hub/models--spatialgeography--bert-tiny-sst2-sentiment-demo/snapshots/17880ce23e14f356569bf67045e4def927630b89/model.safetensors": "161022af1c5137c13bed1bcb5efb65ad10a348c7d7673194c96cbbe4605b0227",
+      "theta-frame-revision/target-cache/hub/models--Dhrubog--approval-gate-classifier/snapshots/8b7ccafcbac3949ed45445d4dca6357b25f9907a/config.json": "0e63908ac468f78b605987832eae070c61faf9f7dc8a56cafac29bfda22e9257",
+      "theta-frame-revision/target-cache/hub/models--Dhrubog--approval-gate-classifier/snapshots/8b7ccafcbac3949ed45445d4dca6357b25f9907a/model.safetensors": "bd0f776458b9a1fa0fb5011f1d347cdcee4e2fc871712180869f85b1bc04039a",
+      "theta-frame-revision/target-cache/hub/models--zenvex-hf--semantic-chunk-boundary-bert/snapshots/2cf28284e53d20a696ce4111f368d312fef5399b/config.json": "42f1b53519a66813391bd27984b921609c53379a76613abfeb47de04514a92d6",
+      "theta-frame-revision/target-cache/hub/models--zenvex-hf--semantic-chunk-boundary-bert/snapshots/2cf28284e53d20a696ce4111f368d312fef5399b/model.safetensors": "1bf1e65605e7d69db9405410e81295b57711816cbfeaf398ba6ef938f73fe1c7",
+      "theta-frame-revision/target-cache/hub/models--smrzn--gesture-music-vit-base/snapshots/239096382b83d8ca40c8a92d16a8a5e94a1632d9/config.json": "6c39755e2ff78c6a122a38c85baed46ffcf160acf0caba4a2f9db429e983b638",
+      "theta-frame-revision/target-cache/hub/models--smrzn--gesture-music-vit-base/snapshots/239096382b83d8ca40c8a92d16a8a5e94a1632d9/model.safetensors": "c32b4e5924768e4588108993685cf36fcea4a7d57fdde4a085707b0184f767a3",
+      "theta-frame-revision/target-cache/hub/models--ezejiemmanuel--vit-retina-multidisease-odir5k-384/snapshots/f0e2a2edeafb9da99210618e76c4950e8654fdbb/config.json": "1f627344a0db3db94506f1dc7216fada92e0fab8a6ec71c7a156c72768f4f28d",
+      "theta-frame-revision/target-cache/hub/models--ezejiemmanuel--vit-retina-multidisease-odir5k-384/snapshots/f0e2a2edeafb9da99210618e76c4950e8654fdbb/model.safetensors": "229025a8588bcd14773b6afdc79ec2c11601e3dc69c562ca042d2564cc7518ce",
+      "theta-frame-revision/target-cache/hub/models--tchamna--whisper-tiny-nufi-checkpoint-10956/snapshots/1399b05c8254636115f77e9d9c6e7b204c2c8bbe/config.json": "8c94278244aa2337f1606b3a964d988f8ed42a08a0621652e91ce18db568bb60",
+      "theta-frame-revision/target-cache/hub/models--tchamna--whisper-tiny-nufi-checkpoint-10956/snapshots/1399b05c8254636115f77e9d9c6e7b204c2c8bbe/model.safetensors": "15eb77f06d3855ef97a3ff65afd31ec21c94aaa1bd4bd633164d3c0a8b151b21",
+      "theta-frame-revision/target-cache/hub/models--turaco-research--turaco-asr-wes-base/snapshots/23d444a7e1f47e3470616c59b6dbf0cb1ccc88e8/config.json": "10d18f419eca34db5f82b2b767a8b72cb5e0098e29be5c6e77583ff83148284f",
+      "theta-frame-revision/target-cache/hub/models--turaco-research--turaco-asr-wes-base/snapshots/23d444a7e1f47e3470616c59b6dbf0cb1ccc88e8/model.safetensors": "4c2bbcac24f0e1e166e48d2bf04c5dfaf766cfeaca879c1263fc5c365220e330",
+      "theta-c-tied/c_tied.py": "94678707397affceae18a29d97b20b75124b74e6136b8cec1b3b304abea101a6",
+      "theta-c-tied/worker.py": "66a286327ed69738eb4eddd9782b4fccdfcbf1a66517d0fa2b3f371ec17d27ee",
+      "theta-c-tied/config.py": "d5d501a13f12fa884705d7e9b25a70262d698b67020a4034a356588c9721ac17",
+      "theta-c-tied/supervisor.py": "4289158839969cd590c629927d98f61f72e1feb6784f023b0755cc9b097f7e07",
+      "theta-c-tied/dispatch.py": "5c8a83fac0184f2190567895257a3ea7a11a0eadd937267670d69bf6e5e490cd",
+      "theta-c-tied/score.py": "2f4e20f332b33c4cae56d55eb6eff76c3273aa8f57ff83cca8fb01bfa1017399",
+      "theta-c-tied/test_c_tied.py": "06690fb671b9d8366a2a3ea5e7bf451ba6c93c6912614e9a6e84d9d42d4d37df",
+      "theta-c-tied/test_dispatch.py": "c2d0bd7c0b8456d472088727eb55bdcb8210ea9ac3b921b5c0b7255cc518ce1b",
+      "theta-c-tied/INTERVENTION_AMENDMENT.md": "129f003320cc658acf67398d7e805f04b2bafe7e4d10545b4643cf91b481a6bd",
+      "theta-exploratory-preflight/evidence/freeze/FROZEN_PREFLIGHT_CONFIG.json": "59bd6d4edb0653dd0a6d0e9726b34fe66049fe37122dbbe782604e66ad7541ad",
+      "theta-exploratory-preflight/evidence/freeze/PREREGISTRATION_AMENDMENT_PROPOSAL.md": "b2543f5cd635755813ca0c9ac1dd20802a11be57d629f3661f18505fdf6b2f38",
+      "theta-exploratory-preflight/state_audit.py": "696fc15afe28a6c5635c466b0b9669bc99b62d0bc88758bc1904e3890df5c20e",
+      "theta-exploratory-preflight/evidence/freeze/SAMPLE_MANIFEST.json": "d830994cdb75167be9f7cdd9778ce5bdd41df2a90dfe7b49ff57c090e522b1b0",
+      "theta-frame-revision/safeguards/run_guard.py": "876d4caee593995532b527daca3861a809402e314684e6c8638851a5e2210b50",
+      "theta-candidate-b-validation/evidence/experiment_manifest.json": "53865e62c2b7f90f133a57d4b65b586da40b2ba3875147fc2417e82d8d037c9f",
+      "theta-candidate-b-validation/evidence/sample.csv": "19d487248c0be6294cd6eeaf7fc044ac3fee0b81caf473e2340854eb58beefe3",
+      "theta-candidate-b-validation/runs/v2/PREREGISTRATION.md": "0f35ed535d6cb3985a3160028a8f6d22db78a1beab0de7164c81f80da7fa8bf2",
+      "theta-candidate-b-validation/runs/v2/b1_theta_probe.py": "aa22fdfc11bc7a9a28b5b86b73e1028b66a08f6d99a40595420adc061cf19af8",
+      "theta-candidate-b-validation/runs/v2/manifest.py": "bfc29219adb784a2fe8cc0c7d47a0e62621cd30cb9c051f410178b97b00c23ab",
+      "theta-determinism/runs/revalidated4/call_0.npy": "89955598b3dd9df8704130e21b343514533e437dab97b3e7412810c7f914e6ad",
+      "theta-determinism/runs/short4/kernel_profile.json": "38817f988fedd5574da2d2c832cb08f53c030302513a87ffde67718ca25aa469",
+      "theta-candidate-b-validation/evidence/b1_work/struct/spatialgeography__bert-tiny-sst2-sentiment-demo.pt": "1a02a9e0f58370a52eb40fb8494c66f73dde91062e89f1ba1598a14cfb773cd3",
+      "theta-candidate-b-validation/.venv313/lib/python3.13/site-packages/theta/__init__.py": "eb6087d487a877e593b4bc13edfac7234eeacf9692e0e2cefd357244cf599821",
+      "theta-candidate-b-validation/.venv313/lib/python3.13/site-packages/theta/configuration.py": "08d3d53eaddecf2c6d7a376894756bd2499b6b02873bfaaee4f723e9e3ee9f67",
+      "theta-candidate-b-validation/.venv313/lib/python3.13/site-packages/theta/lape.py": "46190bc89de48f5652969455ed5576fb031ead733664bc0e9166223e9c2a51d0",
+      "theta-candidate-b-validation/.venv313/lib/python3.13/site-packages/theta/model/__init__.py": "00cbda81e2df28894918421c6d61c36af73fb40e51253586ba754040d2707fbd",
+      "theta-candidate-b-validation/.venv313/lib/python3.13/site-packages/theta/model/autoencoder.py": "55f8262f37725b5412fa5795e23dd84abf8e0c2f24b0c0db5c537668599394bd",
+      "theta-candidate-b-validation/.venv313/lib/python3.13/site-packages/theta/model/conditioning.py": "3e40a8fca2abc74da1608191af6dc8ad94921b0f910db02ff44c48b8ecefee64",
+      "theta-candidate-b-validation/.venv313/lib/python3.13/site-packages/theta/model/gpt_transformer.py": "bee71c3f4b1e4b602816536414740eea12ed8ea6618f8977f06988e4d77cbb7a",
+      "theta-candidate-b-validation/.venv313/lib/python3.13/site-packages/theta/model/position.py": "87cc72d87f6e72da4937c8d4e6243dbfb48c128e977beb9add3e73c26f50335e",
+      "theta-candidate-b-validation/.venv313/lib/python3.13/site-packages/theta/model/sampler.py": "447422afc1a3282e753db99b85a8b13957ecb219677c779b247752f04b60802b",
+      "theta-candidate-b-validation/.venv313/lib/python3.13/site-packages/theta/model/transformer.py": "f00d10d840eb21b2145c32c99cf99059d88371afb3b229b1160a46cd0b32030a",
+      "theta-candidate-b-validation/.venv313/lib/python3.13/site-packages/theta/modeling.py": "8e3799de97435e8a3097a90f316e9b858473767f9bca9cc124c79059da0fa22c",
+      "theta-candidate-b-validation/.venv313/lib/python3.13/site-packages/theta/pipeline_weight_space.py": "e86f2399b515fb9986f3c45842466bc896c44f214a25eea7710577e042b9de00",
+      "theta-candidate-b-validation/.venv313/lib/python3.13/site-packages/theta/prompt.py": "dd540a024f46761b64a4282e516c9009d73b02b031ff29dc86ee598a336fcf2d",
+      "theta-candidate-b-validation/.venv313/lib/python3.13/site-packages/theta/tokenizer.py": "b5500466502eb8691ea34357bafb6da3812c78a5ddf9b2fae00ec4c1bfaa998c",
+      "theta-candidate-b-validation/.venv313/lib/python3.13/site-packages/theta/windowing.py": "547384dec00fb947a4b6be29392089b7db239323e1729ebca9430d69e44be07d"
+    }
+  }
+}

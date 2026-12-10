@@ -1,0 +1,10 @@
+{
+  "idx": 1,
+  "arm": "A",
+  "repo_id": "zenvex-hf/semantic-chunk-boundary-bert",
+  "configuration_sha256": "48e3dbedeab52e9ad0ad45c6d2a67255b0be39b77e69ed715253f06d976bb26b",
+  "output_sha256": "9abcccbaac28c7b55461f8d59be65a1590407d0ad67a7def8cfeaa719dffcd81",
+  "windows": 81,
+  "tokens": 164515,
+  "structure_sha256": "c6d4e98be5b4ca99433e2724f56e94a78a35ce97ed093e27f2e511e5e722ddcb"
+}

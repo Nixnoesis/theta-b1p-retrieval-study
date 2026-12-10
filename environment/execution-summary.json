@@ -1,0 +1,18 @@
+{
+  "encodes": 18,
+  "windows": 2400,
+  "failed": 0,
+  "skipped": 0,
+  "experimental_elapsed_seconds": 1375.2258381843567,
+  "resumed_total_elapsed_seconds": 1671.0904190540314,
+  "experimental_start": 1796910280.2124538,
+  "experimental_sealed": 1796911655.438292,
+  "scoring_start": 1796911655.45946,
+  "scoring_sealed": 1796911877.669028,
+  "execution_deadline": 1796919502.023749,
+  "experimental_resource_samples": 3754,
+  "peak_sampled_rss_bytes": 2758082560,
+  "minimum_available_fraction": 0.28,
+  "maximum_swap_growth_bytes": 110750598,
+  "minimum_disk_free_bytes": 153839026176
+}

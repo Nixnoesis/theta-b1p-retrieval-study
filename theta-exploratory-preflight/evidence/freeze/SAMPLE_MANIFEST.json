@@ -1,0 +1,145 @@
+{
+  "release": false,
+  "experimental_encodes": 18,
+  "experimental_windows": 2400,
+  "rows": [
+    {
+      "repo_id": "Dhrubog/approval-gate-classifier",
+      "revision": "8b7ccafcbac3949ed45445d4dca6357b25f9907a",
+      "model_type": "bert",
+      "arch_class": "BertForSequenceClassification",
+      "arm_order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "seed_index": {
+        "A": null,
+        "B": 0,
+        "C": 0
+      },
+      "B_effective_seed": 1163069639,
+      "C_master_seed": 3225472819,
+      "C_key_rng": "stable_seed(C_master_seed,key) mod 2^31",
+      "expected_windows_per_arm": 56,
+      "checkpoint_sha256": "bd0f776458b9a1fa0fb5011f1d347cdcee4e2fc871712180869f85b1bc04039a",
+      "model_config_sha256": "0e63908ac468f78b605987832eae070c61faf9f7dc8a56cafac29bfda22e9257",
+      "float_state_schema_sha256": "1c279ca20c71204716a7c8be32f50e933cd0bdb45e3ac679f135d1f8c2cce4ee"
+    },
+    {
+      "repo_id": "zenvex-hf/semantic-chunk-boundary-bert",
+      "revision": "2cf28284e53d20a696ce4111f368d312fef5399b",
+      "model_type": "bert",
+      "arch_class": "BertForSequenceClassification",
+      "arm_order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "seed_index": {
+        "A": null,
+        "B": 0,
+        "C": 0
+      },
+      "B_effective_seed": 513685140,
+      "C_master_seed": 569840516,
+      "C_key_rng": "stable_seed(C_master_seed,key) mod 2^31",
+      "expected_windows_per_arm": 81,
+      "checkpoint_sha256": "1bf1e65605e7d69db9405410e81295b57711816cbfeaf398ba6ef938f73fe1c7",
+      "model_config_sha256": "42f1b53519a66813391bd27984b921609c53379a76613abfeb47de04514a92d6",
+      "float_state_schema_sha256": "024ad39305d2c02de88ba75c9b1633e4871d33be93ab4d2a58fdec7ee331b1a6"
+    },
+    {
+      "repo_id": "smrzn/gesture-music-vit-base",
+      "revision": "239096382b83d8ca40c8a92d16a8a5e94a1632d9",
+      "model_type": "vit",
+      "arch_class": "ViTForImageClassification",
+      "arm_order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "seed_index": {
+        "A": null,
+        "B": 0,
+        "C": 0
+      },
+      "B_effective_seed": 1365349225,
+      "C_master_seed": 3568112187,
+      "C_key_rng": "stable_seed(C_master_seed,key) mod 2^31",
+      "expected_windows_per_arm": 164,
+      "checkpoint_sha256": "c32b4e5924768e4588108993685cf36fcea4a7d57fdde4a085707b0184f767a3",
+      "model_config_sha256": "6c39755e2ff78c6a122a38c85baed46ffcf160acf0caba4a2f9db429e983b638",
+      "float_state_schema_sha256": "8c0b06ac919f6ea51759320f2e4b6716a306e8091303c21100dd5c945071a9eb"
+    },
+    {
+      "repo_id": "ezejiemmanuel/vit-retina-multidisease-odir5k-384",
+      "revision": "f0e2a2edeafb9da99210618e76c4950e8654fdbb",
+      "model_type": "vit",
+      "arch_class": "ViTForImageClassification",
+      "arm_order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "seed_index": {
+        "A": null,
+        "B": 0,
+        "C": 0
+      },
+      "B_effective_seed": 898350292,
+      "C_master_seed": 2680938368,
+      "C_key_rng": "stable_seed(C_master_seed,key) mod 2^31",
+      "expected_windows_per_arm": 165,
+      "checkpoint_sha256": "229025a8588bcd14773b6afdc79ec2c11601e3dc69c562ca042d2564cc7518ce",
+      "model_config_sha256": "1f627344a0db3db94506f1dc7216fada92e0fab8a6ec71c7a156c72768f4f28d",
+      "float_state_schema_sha256": "bb9aae78f916463f865ce8f5315eed2310bac80659ef22631703d18f6d0de160"
+    },
+    {
+      "repo_id": "tchamna/whisper-tiny-nufi-checkpoint-10956",
+      "revision": "1399b05c8254636115f77e9d9c6e7b204c2c8bbe",
+      "model_type": "whisper",
+      "arch_class": "WhisperForConditionalGeneration",
+      "arm_order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "seed_index": {
+        "A": null,
+        "B": 0,
+        "C": 0
+      },
+      "B_effective_seed": 801073890,
+      "C_master_seed": 3070750199,
+      "C_key_rng": "stable_seed(C_master_seed,key) mod 2^31",
+      "expected_windows_per_arm": 144,
+      "checkpoint_sha256": "15eb77f06d3855ef97a3ff65afd31ec21c94aaa1bd4bd633164d3c0a8b151b21",
+      "model_config_sha256": "8c94278244aa2337f1606b3a964d988f8ed42a08a0621652e91ce18db568bb60",
+      "float_state_schema_sha256": "73b815f6a45c2bc8723d3b3384076c95d178ff78144901ed6394d4198332fe52"
+    },
+    {
+      "repo_id": "turaco-research/turaco-asr-wes-base",
+      "revision": "23d444a7e1f47e3470616c59b6dbf0cb1ccc88e8",
+      "model_type": "whisper",
+      "arch_class": "WhisperForConditionalGeneration",
+      "arm_order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "seed_index": {
+        "A": null,
+        "B": 0,
+        "C": 0
+      },
+      "B_effective_seed": 87299395,
+      "C_master_seed": 27667002,
+      "C_key_rng": "stable_seed(C_master_seed,key) mod 2^31",
+      "expected_windows_per_arm": 190,
+      "checkpoint_sha256": "4c2bbcac24f0e1e166e48d2bf04c5dfaf766cfeaca879c1263fc5c365220e330",
+      "model_config_sha256": "10d18f419eca34db5f82b2b767a8b72cb5e0098e29be5c6e77583ff83148284f",
+      "float_state_schema_sha256": "b5393c2845029bbef64813deb1d6d6759f79aaab5b0f5cf50155f892dda4e7cf"
+    }
+  ]
+}

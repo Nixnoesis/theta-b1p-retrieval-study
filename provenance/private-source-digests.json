@@ -1,0 +1,14 @@
+{
+  "missing_artifacts_report": "219609f250710382d1752ea09e24e1cafee8d2e5f6ba8142348fbbc2a62a468a",
+  "darwin_linux_supervisor_preflight": "c304498ce545c3493a11c00134632b1cdbf0a188959f84c244c0ba0dbe2b3c76",
+  "darwin_first_probe_error": "0a9c2687dbcea75a25569619eedfb63a95d42c8cdc9d9b48a50a4fbf24f17586",
+  "darwin_runtime_dependency_hold": "c0bee56a7dc36c08f29585812f3cab9c20bbf0621be01104e6ca331b5b901afb",
+  "original_darwin_golden_npy": "892cebd8cccc9315a9edf0f3483fc04dfd5e97cd698b47e5ec62bb50b2bf4d23",
+  "original_darwin_golden_receipt": "93a4ab2093780012c9f132549c3d30da3abeaf0a45979b2496cecc0647e5a5b3",
+  "original_darwin_golden_worker_log": "4c00cfa72f2cb5e9c5dde38418d1cb73537e1ed9f66a11028040268575b1cc41",
+  "original_darwin_golden_supervision_log": "3483fc4f8ad65f139675d91e5ba49058bdeb7fd3a9ba490c5a29bc57edc35756",
+  "power_gate_log": "706e661ec8b23bd7fd163c0f63a03a828ec49c60cb772ad57b70a6d9ba9c09fd",
+  "final_research_note_private": "a175fbe47575cac2cf61998eb96eb73f264433ba3fb9f9d1076ffc07f22537ab",
+  "independent_report_private": "f2fe25f075cef181bf59f4f7056dd71ede2d7102ad6128542610b91f0718fd42",
+  "prior_evidence_archive": "a490def78b4dc40d77dc93e8d00f9f78ea4b8d94d4caa825379e2bb65f329c2d"
+}

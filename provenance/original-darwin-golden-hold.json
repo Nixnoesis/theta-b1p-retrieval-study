@@ -1,0 +1,13 @@
+{
+  "local_sha256": "f7af79b1e875df96bded6212da75b056daaa4a62d795de42bc2fc913f8d04c03",
+  "amd_sha256": "4f5b3c5bcc6f2660464d0decc6f41d2472e194ece1ef33cbce44fb7c90e109ea",
+  "n_elements": 128,
+  "bitwise_different_elements": 122,
+  "absolute_l2": 1.7868266378026446e-06,
+  "elapsed_seconds": 33.759,
+  "samples": 106,
+  "peak_sample_rss": 1067597824,
+  "minimum_available_fraction": 0.28,
+  "peak_swap_growth_bytes": 169418424,
+  "exit_code": 1
+}

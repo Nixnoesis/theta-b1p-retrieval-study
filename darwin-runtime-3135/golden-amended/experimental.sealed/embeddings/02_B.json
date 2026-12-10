@@ -1,0 +1,10 @@
+{
+  "idx": 2,
+  "arm": "B",
+  "repo_id": "smrzn/gesture-music-vit-base",
+  "configuration_sha256": "48e3dbedeab52e9ad0ad45c6d2a67255b0be39b77e69ed715253f06d976bb26b",
+  "output_sha256": "2ed7685044f1075e5bc4ba59c026f6858ca21125a258fb23c40d45573c96a1b5",
+  "windows": 164,
+  "tokens": 335206,
+  "structure_sha256": "0dbef46a2022e07dd1ad71c09c90c190ad25c14f7b8016a363b1ba9858a8b94b"
+}

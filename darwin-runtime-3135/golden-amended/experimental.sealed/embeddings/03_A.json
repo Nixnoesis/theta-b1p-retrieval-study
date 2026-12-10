@@ -1,0 +1,10 @@
+{
+  "idx": 3,
+  "arm": "A",
+  "repo_id": "ezejiemmanuel/vit-retina-multidisease-odir5k-384",
+  "configuration_sha256": "48e3dbedeab52e9ad0ad45c6d2a67255b0be39b77e69ed715253f06d976bb26b",
+  "output_sha256": "9d1a174d08386b1258068cf0e58763a3861bb22dfb3e73d0faabe814b60dec24",
+  "windows": 165,
+  "tokens": 336316,
+  "structure_sha256": "786391e7bb08e79d5b9debefe16556a886c647621a3b0f25356077dc2eeb9f66"
+}

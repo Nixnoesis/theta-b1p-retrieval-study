@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this research artifact using the following metadata."
+title: "Theta B1P: A matched structural control study of weight-space retrieval"
+type: dataset
+version: "1.0.0"
+authors:
+  - given-names: Yuxuan
+    family-names: Zhang
+    alias: Nixnoesis
+    orcid: "https://orcid.org/0009-0000-8371-1964"
+    website: "https://github.com/Nixnoesis"
+abstract: "An independent six-checkpoint exploratory evaluation of numerical interventions and structural conditioning in Theta-200M nearest-neighbor retrieval."
+keywords:
+  - weight space learning
+  - model embeddings
+  - nearest-neighbor retrieval
+  - exploratory research

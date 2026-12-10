@@ -1,0 +1,268 @@
+{
+  "gallery_sha256": "24aadaaf8aa2603dd56f5b01d0825d96ac303ca1848fb2def62e52ed08f41d7e",
+  "rows": 50000,
+  "normalized_l2": 8.836528551095583e-07,
+  "query_cosine": 0.9999999999996096,
+  "comparisons": {
+    "float64": {
+      "amd": {
+        "hit": true,
+        "nearest": {
+          "row": 35362,
+          "model_idx": 35362,
+          "type": "bert",
+          "score": 0.998185671253987,
+          "domain": "text",
+          "task_group": "discriminative"
+        },
+        "top2_gap": 4.5688781257879896e-05,
+        "type_margin": 0.027046855215030474,
+        "closest_same": {
+          "row": 35362,
+          "model_idx": 35362,
+          "type": "bert",
+          "score": 0.998185671253987,
+          "domain": "text",
+          "task_group": "discriminative"
+        },
+        "closest_other": {
+          "row": 10729,
+          "model_idx": 10729,
+          "type": "vision-encoder-decoder",
+          "score": 0.9711388160389566,
+          "domain": "vision",
+          "task_group": "generative"
+        },
+        "top10": [
+          35362,
+          1171,
+          29616,
+          9140,
+          17815,
+          10191,
+          14161,
+          1426,
+          16411,
+          26283
+        ],
+        "exact_top_ties": 1
+      },
+      "darwin": {
+        "hit": true,
+        "nearest": {
+          "row": 35362,
+          "model_idx": 35362,
+          "type": "bert",
+          "score": 0.9981856761078645,
+          "domain": "text",
+          "task_group": "discriminative"
+        },
+        "top2_gap": 4.568839686736048e-05,
+        "type_margin": 0.027046813418094562,
+        "closest_same": {
+          "row": 35362,
+          "model_idx": 35362,
+          "type": "bert",
+          "score": 0.9981856761078645,
+          "domain": "text",
+          "task_group": "discriminative"
+        },
+        "closest_other": {
+          "row": 10729,
+          "model_idx": 10729,
+          "type": "vision-encoder-decoder",
+          "score": 0.9711388626897699,
+          "domain": "vision",
+          "task_group": "generative"
+        },
+        "top10": [
+          35362,
+          1171,
+          29616,
+          9140,
+          17815,
+          10191,
+          14161,
+          1426,
+          16411,
+          26283
+        ],
+        "exact_top_ties": 1
+      },
+      "ranks": {
+        "1171": [
+          2,
+          2
+        ],
+        "1426": [
+          8,
+          8
+        ],
+        "9140": [
+          4,
+          4
+        ],
+        "10191": [
+          6,
+          6
+        ],
+        "14161": [
+          7,
+          7
+        ],
+        "16411": [
+          9,
+          9
+        ],
+        "17815": [
+          5,
+          5
+        ],
+        "26283": [
+          10,
+          10
+        ],
+        "29616": [
+          3,
+          3
+        ],
+        "35362": [
+          1,
+          1
+        ]
+      },
+      "arithmetic_allowance": 9.094947017729282e-13,
+      "required_top1_margin": 1.7673066197138184e-06
+    },
+    "float32": {
+      "amd": {
+        "hit": true,
+        "nearest": {
+          "row": 35362,
+          "model_idx": 35362,
+          "type": "bert",
+          "score": 0.9981857538223267,
+          "domain": "text",
+          "task_group": "discriminative"
+        },
+        "top2_gap": 4.589557647705078e-05,
+        "type_margin": 0.027046918869018555,
+        "closest_same": {
+          "row": 35362,
+          "model_idx": 35362,
+          "type": "bert",
+          "score": 0.9981857538223267,
+          "domain": "text",
+          "task_group": "discriminative"
+        },
+        "closest_other": {
+          "row": 10729,
+          "model_idx": 10729,
+          "type": "vision-encoder-decoder",
+          "score": 0.9711388349533081,
+          "domain": "vision",
+          "task_group": "generative"
+        },
+        "top10": [
+          35362,
+          1171,
+          29616,
+          9140,
+          17815,
+          10191,
+          14161,
+          1426,
+          16411,
+          26283
+        ],
+        "exact_top_ties": 1
+      },
+      "darwin": {
+        "hit": true,
+        "nearest": {
+          "row": 35362,
+          "model_idx": 35362,
+          "type": "bert",
+          "score": 0.9981857538223267,
+          "domain": "text",
+          "task_group": "discriminative"
+        },
+        "top2_gap": 4.589557647705078e-05,
+        "type_margin": 0.027046918869018555,
+        "closest_same": {
+          "row": 35362,
+          "model_idx": 35362,
+          "type": "bert",
+          "score": 0.9981857538223267,
+          "domain": "text",
+          "task_group": "discriminative"
+        },
+        "closest_other": {
+          "row": 10729,
+          "model_idx": 10729,
+          "type": "vision-encoder-decoder",
+          "score": 0.9711388349533081,
+          "domain": "vision",
+          "task_group": "generative"
+        },
+        "top10": [
+          35362,
+          1171,
+          29616,
+          9140,
+          17815,
+          10191,
+          14161,
+          1426,
+          16411,
+          26283
+        ],
+        "exact_top_ties": 1
+      },
+      "ranks": {
+        "1171": [
+          2,
+          2
+        ],
+        "1426": [
+          8,
+          8
+        ],
+        "9140": [
+          4,
+          4
+        ],
+        "10191": [
+          6,
+          6
+        ],
+        "14161": [
+          7,
+          7
+        ],
+        "16411": [
+          9,
+          9
+        ],
+        "17815": [
+          5,
+          5
+        ],
+        "26283": [
+          10,
+          10
+        ],
+        "29616": [
+          3,
+          3
+        ],
+        "35362": [
+          1,
+          1
+        ]
+      },
+      "arithmetic_allowance": 6.736964597298112e-07,
+      "required_top1_margin": 2.4410021699489278e-06
+    }
+  }
+}

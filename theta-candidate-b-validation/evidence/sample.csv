@@ -1,0 +1,2 @@
+repo_id,revision,arch_class,model_type,pipeline_tag,domain_label,task_group_label,created_at,n_params,split
+spatialgeography/bert-tiny-sst2-sentiment-demo,17880ce23e14f356569bf67045e4def927630b89,BertForSequenceClassification,bert,text-classification,text,discriminative,2026-11-22,4386178,micro

@@ -1,0 +1,9 @@
+{
+  "encodes": 18,
+  "windows": 2400,
+  "outputs": {
+    "retrieval.json": "b8501a13f4ea51f1c85370ec9462d803f1acd59f45d612db576d8cf897e1adc8",
+    "retrieval_scores.npz": "037f1ff394147606ab6d820c378b586439fa5c60fc9d96ede96f2e19801902ee",
+    "EXPLORATORY_PILOT_REPORT.md": "66b5d525e6e499ef5a0921ebdefe2e438e9ea25e309a8bf2e932d31e54da717d"
+  }
+}

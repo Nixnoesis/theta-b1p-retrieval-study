@@ -1,0 +1,21 @@
+{
+  "stage": "golden1",
+  "fixture_repo": "spatialgeography/bert-tiny-sst2-sentiment-demo",
+  "fixture_revision": "17880ce23e14f356569bf67045e4def927630b89",
+  "pooled_bytes_sha256": "f7af79b1e875df96bded6212da75b056daaa4a62d795de42bc2fc913f8d04c03",
+  "backend": [
+    "aten::_scaled_dot_product_flash_attention_for_cpu",
+    "aten::scaled_dot_product_attention"
+  ],
+  "relative_l2": 8.994881230138958e-07,
+  "max_abs": 4.246830940246582e-07,
+  "windows": 17,
+  "tokens": 33752,
+  "structure_sha256": "a6b6059f7e132bfa6e27dd47e4de62cf964fb3a58ce3b6e8921be502371c25ff",
+  "amended_comparison": {
+    "max_abs": 4.246830940246582e-07,
+    "relative_l2": 8.994881207310168e-07,
+    "max_abs_ceiling": 1e-06,
+    "relative_l2_ceiling": 1e-05
+  }
+}
